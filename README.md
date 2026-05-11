@@ -1,6 +1,9 @@
 # TraceUI
 A modern realtime infrastructure monitoring dashboard built with React, TypeScript, TailwindCSS, and Storybook.
 
+## Live Demo
+https://traceui-dyis.vercel.app/
+
 ## Features
 - 📊 Live performance charts
 - 📡 Dynamic API status monitor
