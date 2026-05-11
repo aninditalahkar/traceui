@@ -4,6 +4,15 @@ A modern realtime infrastructure monitoring dashboard built with React, TypeScri
 ## Live Demo
 https://traceui-dyis.vercel.app/
 
+## Preview
+
+### Dashboard
+![Dashboard](./public/screenshots/dashboard.png)
+### Storybook
+![Storybook](./public/screenshots/storybook.png)
+### Live Chart
+![Live Chart](./public/screenshots/chart.png)
+
 ## Features
 - 📊 Live performance charts
 - 📡 Dynamic API status monitor
